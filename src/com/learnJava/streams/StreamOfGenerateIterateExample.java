@@ -14,7 +14,8 @@ public class StreamOfGenerateIterateExample {
 
         // Stream.iterate
         System.out.println("Stream.iterate");
-        Stream<Integer> iterateStream = Stream.iterate(1, x -> x * 2).limit(10);
+        Stream<Integer> iterateStream = Stream.iterate(1, x -> x * 2)
+                .limit(10);
         iterateStream.forEach(System.out::println);
 
         // Stream.generate

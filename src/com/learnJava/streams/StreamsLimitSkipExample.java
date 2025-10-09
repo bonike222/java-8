@@ -7,13 +7,13 @@ public class StreamsLimitSkipExample {
 
     public static Optional<Integer> limit(List<Integer> integers) {
         return integers.stream()
-                .limit(3)
+                .limit(3)   //6,7,8
                 .reduce((x,y) -> x + y);
     }
 
     public static Optional<Integer> skip(List<Integer> integers) {
         return integers.stream()
-                .skip(3)
+                .skip(3)    //9,10
                 .reduce((x,y) -> x + y);
     }
 
